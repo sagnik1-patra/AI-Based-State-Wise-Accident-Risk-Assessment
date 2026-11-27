@@ -1,0 +1,54 @@
+project:
+  name: AI-Based State-Wise Accident Risk Assessment
+  version: '1.0'
+  task: Regression
+  algorithm: Artificial Neural Network
+  framework: TensorFlow Keras
+dataset:
+  filename: RS_Session_265_AU_1871_A_and_B_1.csv
+  original_years:
+  - 2020
+  - 2021
+  - 2022
+  training_year: 2021
+  testing_year: 2022
+  training_samples: 35
+  testing_samples: 35
+  target: Fatalities
+  features:
+  - Accidents
+  - Previous_Accidents
+  - Previous_Fatalities
+  - Previous_Fatality_Ratio
+  - Accident_Growth
+  - Log_Accidents
+architecture:
+  input_features: 6
+  hidden_layers:
+  - 16
+  - 8
+  hidden_activation: relu
+  output_activation: linear
+  dropout: 0.1
+  l2_regularization: 0.001
+training:
+  optimizer: Adam
+  learning_rate: 0.001
+  maximum_epochs: 300
+  completed_epochs: 116
+  batch_size: 4
+  validation_split: 0.2
+  random_seed: 42
+  loss: mean_squared_error
+performance:
+  MAE: 19.041424315316338
+  MSE: 4804.543961723123
+  RMSE: 69.31481776448037
+  R2: 0.8390882605742105
+baseline_performance:
+  MAE: 18.714285714285715
+  RMSE: 66.21760663578402
+  R2: 0.8531471034135596
+postprocessing:
+  nonnegative_predictions: true
+  zero_accidents_zero_fatalities: true

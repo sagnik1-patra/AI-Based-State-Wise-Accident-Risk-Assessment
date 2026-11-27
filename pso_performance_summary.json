@@ -1,0 +1,31 @@
+{
+    "algorithm": "Particle Swarm Optimization",
+    "model": "Artificial Neural Network",
+    "completed_iterations": 178,
+    "swarm_size": 60,
+    "optimized_parameters": 257,
+    "best_training_fitness": 0.0031958693837662,
+    "selected_model_fitness": 0.01398915400114571,
+    "best_validation_loss": 0.00529542836402341,
+    "best_validation_iteration": 118,
+    "metrics": {
+        "Model": "PSO Optimized ANN",
+        "MAE": 25.558122416479247,
+        "MSE": 3766.1429485536955,
+        "RMSE": 61.368908647243316,
+        "R2_Score": 0.8738659449042481,
+        "R2_Percentage": 87.38659449042481
+    },
+    "risk_thresholds": {
+        "low": 28.286274509803924,
+        "high": 43.69806338028169
+    },
+    "total_actual_fatalities": 1856.0,
+    "total_predicted_fatalities": 1821.1634521484375,
+    "risk_distribution": {
+        "No Recorded Accidents": 7,
+        "Low Risk": 12,
+        "Moderate Risk": 4,
+        "High Risk": 12
+    }
+}

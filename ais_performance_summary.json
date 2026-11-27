@@ -1,0 +1,32 @@
+{
+    "algorithm": "Artificial Immune System",
+    "optimization_method": "Clonal Selection Algorithm",
+    "model": "Artificial Neural Network",
+    "completed_generations": 131,
+    "population_size": 60,
+    "optimized_parameters": 257,
+    "best_training_fitness": 0.0007142591523289736,
+    "selected_model_fitness": 0.0008503394913189406,
+    "best_validation_loss": 0.004262756709065896,
+    "best_validation_generation": 71,
+    "metrics": {
+        "Model": "AIS Optimized ANN",
+        "MAE": 17.87225663321359,
+        "MSE": 3206.1281375689723,
+        "RMSE": 56.62268218275228,
+        "R2_Score": 0.8926217223636009,
+        "R2_Percentage": 89.26217223636009
+    },
+    "risk_thresholds": {
+        "low": 28.286274509803924,
+        "high": 43.69806338028169
+    },
+    "total_actual_fatalities": 1856.0,
+    "total_predicted_fatalities": 1680.6109619140625,
+    "risk_distribution": {
+        "No Recorded Accidents": 7,
+        "Low Risk": 11,
+        "Moderate Risk": 10,
+        "High Risk": 7
+    }
+}

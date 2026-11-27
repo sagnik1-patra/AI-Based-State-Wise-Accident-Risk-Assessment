@@ -1,0 +1,56 @@
+project:
+  name: AI-Based State-Wise Accident Risk Assessment
+  algorithm: Artificial Immune System
+  optimization: Clonal Selection Algorithm
+  model: Artificial Neural Network
+  task: Regression
+dataset:
+  filename: RS_Session_265_AU_1871_A_and_B_1.csv
+  training_year: 2021
+  testing_year: 2022
+  training_samples: 26
+  validation_samples: 9
+  testing_samples: 35
+  features:
+  - Accidents
+  - Previous_Accidents
+  - Previous_Fatalities
+  - Previous_Fatality_Ratio
+  - Accident_Growth
+  - Log_Accidents
+  target: Fatalities
+architecture:
+  input_neurons: 6
+  hidden_layers:
+  - 16
+  - 8
+  output_neurons: 1
+  activation: relu
+  output_activation: linear
+  optimization_parameters: 257
+ais_parameters:
+  population_size: 60
+  maximum_generations: 300
+  completed_generations: 131
+  selected_antibodies: 15
+  clones_per_antibody: 8
+  mutation_rate: 0.15
+  mutation_strength: 0.25
+  diversity_rate: 0.1
+  lower_bound: -3.0
+  upper_bound: 3.0
+  regularization: 0.001
+  patience: 60
+  random_seed: 42
+optimization_results:
+  best_training_fitness: 0.0007142591523289736
+  selected_model_fitness: 0.0008503394913189406
+  best_validation_loss: 0.004262756709065896
+  best_validation_generation: 71
+performance:
+  Model: AIS Optimized ANN
+  MAE: 17.87225663321359
+  MSE: 3206.1281375689723
+  RMSE: 56.62268218275228
+  R2_Score: 0.8926217223636009
+  R2_Percentage: 89.26217223636009

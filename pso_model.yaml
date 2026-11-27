@@ -1,0 +1,55 @@
+project:
+  name: AI-Based State-Wise Accident Risk Assessment
+  algorithm: Particle Swarm Optimization
+  model: Artificial Neural Network
+  task: Regression
+dataset:
+  filename: RS_Session_265_AU_1871_A_and_B_1.csv
+  training_year: 2021
+  testing_year: 2022
+  training_samples: 26
+  validation_samples: 9
+  testing_samples: 35
+  features:
+  - Accidents
+  - Previous_Accidents
+  - Previous_Fatalities
+  - Previous_Fatality_Ratio
+  - Accident_Growth
+  - Log_Accidents
+  target: Fatalities
+architecture:
+  input_neurons: 6
+  hidden_layers:
+  - 16
+  - 8
+  output_neurons: 1
+  hidden_activation: relu
+  output_activation: linear
+  optimization_parameters: 257
+pso_parameters:
+  swarm_size: 60
+  maximum_iterations: 300
+  completed_iterations: 178
+  maximum_inertia: 0.9
+  minimum_inertia: 0.4
+  cognitive_coefficient: 1.5
+  social_coefficient: 1.5
+  lower_bound: -3.0
+  upper_bound: 3.0
+  maximum_velocity: 0.5
+  regularization: 0.001
+  patience: 60
+  random_seed: 42
+optimization_results:
+  best_training_fitness: 0.0031958693837662
+  selected_model_fitness: 0.01398915400114571
+  best_validation_loss: 0.00529542836402341
+  best_validation_iteration: 118
+performance:
+  Model: PSO Optimized ANN
+  MAE: 25.558122416479247
+  MSE: 3766.1429485536955
+  RMSE: 61.368908647243316
+  R2_Score: 0.8738659449042481
+  R2_Percentage: 87.38659449042481
